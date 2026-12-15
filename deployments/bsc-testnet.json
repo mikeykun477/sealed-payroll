@@ -1,0 +1,9 @@
+{
+  "network": "bsc-testnet",
+  "chainId": 97,
+  "contract": "SealedPayroll",
+  "address": "0x0f2129991254cFBad3F0598FCd4c6E0bCA8c2563",
+  "deployer": "0xcaF423c174fe26165A9d267C719803F6F4d8DE7D",
+  "tx": "0x6513a92ae3c20728107971ff713a0af235689ad6d96d6e30c03d77fe57b88104",
+  "explorer": "https://testnet.bscscan.com/address/0x0f2129991254cFBad3F0598FCd4c6E0bCA8c2563"
+}
