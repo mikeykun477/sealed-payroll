@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SealedPayroll — Confidential Payroll on BNB Chain</title>
+<style>body{font-family:system-ui;background:#0b0e11;color:#eaecef;max-width:760px;margin:40px auto;padding:0 20px}h1{color:#f0b90b}card,.card{background:#161a1e;border:1px solid #2b3139;border-radius:12px;padding:20px;margin:16px 0}button{background:#f0b90b;border:0;padding:10px 18px;border-radius:8px;font-weight:700;cursor:pointer}input{background:#0b0e11;color:#fff;border:1px solid #2b3139;border-radius:8px;padding:10px;width:100%;margin:6px 0}code{color:#f0b90b}.muted{color:#848e9c}</style></head>
+<body>
+<h1>🔒 SealedPayroll</h1>
+<p>Confidential payroll on <b>BNB Smart Chain testnet</b> powered by <b>Zama FHEVM</b>. Salaries, bonuses and balances are encrypted onchain — the contract computes payroll without ever seeing an amount. Only you can decrypt your own balance; an auditor sees only the aggregate total.</p>
+<div class="card"><button id="connect">Connect Wallet (BSC Testnet)</button> <span id="acct" class="muted"></span>
+<p class="muted">Contract: <code id="contract">0x0f2129991254cFBad3F0598FCd4c6E0bCA8c2563</code></p></div>
+<div class="card"><h3>Employer</h3>
+<input id="empAddr" placeholder="Employee address 0x…">
+<input id="empSalary" placeholder="Monthly salary (e.g. 5000)" type="number">
+<button id="addEmp">Add employee (encrypted)</button>
+<button id="runPayroll">Run payroll for everyone</button></div>
+<div class="card"><h3>Employee</h3>
+<button id="myBalance">Decrypt my balance</button> <b id="balanceOut"></b>
+<p class="muted">Decryption is authorized by your wallet signature (EIP-712) via the Zama relayer. Nobody else can read it.</p></div>
+<p class="muted">BNB Privacy Hackathon · Zama track · Amounts stored as euint64 cents · <a style="color:#f0b90b" href="https://github.com/mikeykun477/sealed-payroll">GitHub</a></p>
+<script type="module" src="./app.js"></script>
+</body></html>
